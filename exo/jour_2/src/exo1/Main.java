@@ -3,7 +3,6 @@ package exo1;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.Random;
 
 public class Main {
     public static class ComparableExample {
@@ -19,7 +18,5 @@ public class Main {
                 System.out.println(s);
             }
         }
-
-
     }
 }

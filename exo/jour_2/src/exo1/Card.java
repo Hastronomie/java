@@ -1,10 +1,6 @@
 package exo1;
 import java.util.*;
 import java.util.Random;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-
 
 public class Card implements Comparable<Card> {
     private String color;
@@ -17,16 +13,14 @@ public class Card implements Comparable<Card> {
 
     @Override
     public int compareTo(Card c) {
-        if (this.value > c.value){
+        if (this.value > c.value)
             return 1;
-        }
-        if (this. value == c.value){
+        if (this. value == c.value)
             return 0;
-        }
 
-        else {
-            return -1;
-        }
+//        else {
+        return -1;
+//        }
     }
 
     @Override
@@ -49,5 +43,4 @@ public class Card implements Comparable<Card> {
 
         return new Card(randomColor, randomNumber);
     }
-
 }
