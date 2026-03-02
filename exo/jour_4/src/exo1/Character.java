@@ -23,8 +23,11 @@ public abstract class Character {
 
         warrior.passive();
 
-        System.out.println("You: " + warrior.hp + "HP. You take: "+ (ennemy.attack-warrior.defence)+ " damages.");
-        System.out.println("Ennemy :" +ennemy.hp + "HP. He takes: "+ (warrior.attack-ennemy.defence)+ " damages.");
+        System.out.println  (warrior.name + ": You: " + warrior.hp + "HP. You take: " +
+                            (ennemy.attack-warrior.defence)+ " damages.");
+
+        System.out.println  (ennemy.name + ": Ennemy :" +ennemy.hp + "HP. He takes: " +
+                            (warrior.attack-ennemy.defence)+ " damages.");
 
         if ( warrior.hp <= 0 && ennemy.hp <= 0) System.out.println("Everyone lose ! :(");
         else if (warrior.hp <= 0) System.out.println("You lose !");
